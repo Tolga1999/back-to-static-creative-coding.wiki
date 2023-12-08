@@ -36,4 +36,6 @@ Voor het maken van de clippath overlay peak functie heb ik gebruik gemaakt van 2
       <img src="~/assets/img/mystic6.jpg" alt="mystic image">
     </div>
   </div>
+
+Voor het animeren van de tekst en wizard image heb ik gebruik gemaakt van GSAP en de library "Splittype" om de animatie per letter te kunnen uitvoeren.
 ```
