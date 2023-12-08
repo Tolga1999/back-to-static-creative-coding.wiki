@@ -36,6 +36,31 @@ Voor het maken van de clippath overlay peak functie heb ik gebruik gemaakt van 2
       <img src="~/assets/img/mystic6.jpg" alt="mystic image">
     </div>
   </div>
+```
 
-Voor het animeren van de tekst en wizard image heb ik gebruik gemaakt van GSAP en de library "Splittype" om de animatie per letter te kunnen uitvoeren.
+Voor het animeren van de tekst en wizard image heb ik gebruik gemaakt van GSAP en de library "Splittype" om de animatie per letter te kunnen uitvoeren, GSAP en splittype heb ik client side uitgevoerd.
+
+```JS
+  // splittype free library (instead of club GSAP)
+  new SplitType('.title-text')
+
+  gsap.to('.char', { y: 0, stagger: 0.05, delay: 0.2, duration: 0.1 })
+  gsap.fromTo('img', { y: 100, opacity: 0 }, { y: 0, opacity: 1, duration: 1 })
+```
+
+Verder heb ik voor de peak function een mousemove event geschreven die de overlay deels laat zien (dankzij clippath) op de positie van je muis. 
+
+```JS
+window.addEventListener('mousemove', (e) => {
+    const { clientX, clientY } = e;
+    const x = Math.round((clientX / window.innerWidth) * 100);
+    const y = Math.round((clientY / window.innerHeight) * 100);
+
+    gsap.to('.overlay', {
+      '--x': `${x}%`,
+      '--y': `${y}%`,
+      duration: 0.3,
+      ease: 'sine.out'
+    })
+  })
 ```
