@@ -13,3 +13,27 @@ Binnen de ontwerpfase heb ik simpelweg een moodboard gemaakt om te brainstormen 
 <img width="50%" src="https://github.com/Tolga1999/back-to-static-creative-coding/assets/112855878/2d37c5ee-64a4-4f62-93c4-51b35392cd52">
 
 ### Bouwen
+Voor het maken van de clippath overlay peak functie heb ik gebruik gemaakt van 2 overlays, een main overlay en daar bovenop een overlay wat ik wil tonen met clippath.
+
+```HTML
+<div class="main-container">
+    <section>
+      <h1 class="title-text">Partners Overzicht</h1>
+      <img class="wizardImg" src="~/assets/img/wizard.png" alt="wizard hat image">
+    </section>
+  </div>
+
+  <div class="overlay remove-overlay">
+    <section>
+      <h1 class="title-text">Mystical Cards</h1>
+      <img class="wizardImg" src="~/assets/img/wizard2.png" alt="wizard hat image">
+    </section>
+    <div class="mystic-images">
+      <img src="~/assets/img/mystic1.jpg" alt="mystic image">
+      <img src="~/assets/img/mystic2.jpg" alt="mystic image">
+      <img src="~/assets/img/mystic4.jpg" alt="mystic image">
+      <img src="~/assets/img/mystic5.jpg" alt="mystic image">
+      <img src="~/assets/img/mystic6.jpg" alt="mystic image">
+    </div>
+  </div>
+```
