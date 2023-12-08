@@ -64,3 +64,15 @@ window.addEventListener('mousemove', (e) => {
     })
   })
 ```
+
+```CSS
+.overlay{
+    background-color: #303030;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    clip-path: circle(150px at var(--x, 50%) var(--y, 50%));
+    transition: clip-path 50ms;
+}
+```
