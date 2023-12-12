@@ -76,3 +76,11 @@ window.addEventListener('mousemove', (e) => {
     transition: clip-path 50ms;
 }
 ```
+
+## WEEK 2
+
+### Analyseren
+<img width="50%" src="https://github.com/Tolga1999/back-to-static-creative-coding/assets/112855878/9e7f96d1-7739-4b59-93e0-cda675921a4e">
+
+### Ontwerpen 
+### Bouwen
