@@ -87,8 +87,8 @@ window.addEventListener('mousemove', (e) => {
 
 ### Bouwen
 
-```JS
 Elke article krijgt een eventlistener door de foreach loop.
+```JS
 const articles = document.querySelectorAll('article');
 
     articles.forEach(article => {
