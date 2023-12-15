@@ -109,7 +109,17 @@ let totalArticles = 21;
 ```
 
 ```HTML
-    <section>
-       <article v-for="article in totalArticles"></article>
-    </section>
+<section>
+   <article v-for="article in totalArticles"></article>
+</section>
+```
+
+Voor elke article child heb ik een unieke css selector gemaakt met daarin de grid waardes en de unieke kleur
+
+```CSS
+article:nth-child(1) {
+    grid-column: span 2;
+    grid-row: span 2;
+    background-color: #FF8080;
+}
 ```
