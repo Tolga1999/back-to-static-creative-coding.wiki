@@ -86,3 +86,30 @@ window.addEventListener('mousemove', (e) => {
 <img width="50%" src="https://github.com/Tolga1999/back-to-static-creative-coding/assets/112855878/71a4c98c-57cb-455e-bbfd-0be73d6feaf7">
 
 ### Bouwen
+
+```JS
+Elke article krijgt een eventlistener door de foreach loop.
+const articles = document.querySelectorAll('article');
+
+    articles.forEach(article => {
+        article.addEventListener('mousemove', (e) => {
+            // code
+        })
+
+        article.addEventListener('mouseout', () => {
+            article.style.transform = 'perspective(500px) rotateX(0) rotateY(0)'
+        })
+    });
+```
+
+Ik heb een variable aangegeven hoeveel articles ik wil en dit in een nuxt loop gezet binnen me template
+```JS
+// totaal aantal articles
+let totalArticles = 21;
+```
+
+```HTML
+    <section>
+       <article v-for="article in totalArticles"></article>
+    </section>
+```
