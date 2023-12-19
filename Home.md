@@ -128,3 +128,7 @@ article:nth-child(1) {
 
 ### Analyseren
 <img width="50%" src="https://github.com/Tolga1999/back-to-static-creative-coding/assets/112855878/50e395d1-dbf1-4001-a135-33fe5975fecf">
+
+### Ontwerpen
+<img width="50%" src="https://github.com/Tolga1999/back-to-static-creative-coding/assets/112855878/eea4cce0-a636-4154-b6c0-f9194517fb02">
+
