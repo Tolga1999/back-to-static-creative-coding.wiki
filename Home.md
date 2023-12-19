@@ -123,3 +123,8 @@ article:nth-child(1) {
     background-color: #FF8080;
 }
 ```
+
+## WEEK 3
+
+### Analyseren
+<img width="50%" src="https://github.com/Tolga1999/back-to-static-creative-coding/assets/112855878/50e395d1-dbf1-4001-a135-33fe5975fecf">
